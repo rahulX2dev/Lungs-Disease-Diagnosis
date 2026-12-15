@@ -7,7 +7,6 @@ from PIL import Image
 from fastapi import FastAPI, UploadFile, File
 
 import utils.transport
-import utils.session
 app = FastAPI()
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
